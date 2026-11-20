@@ -5,6 +5,7 @@
 Linux user - Devuan with i3
 PRO SIGMA 67
 Club Penguin fan
+GTA6 FAN ALSO :D
 I can use Photoshop (basically) :3
 
 ## My social medias
@@ -47,6 +48,7 @@ No idea too
 
 Club Penguin of course!
 bscause it has aura
+GTA6 aswell as I plaued it on realse day :D (Same with Shinobi art of vengance but GTA6 is another level of relase day player fun :3)
 
 ## Why sm brainrot
 
