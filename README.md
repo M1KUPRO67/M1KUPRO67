@@ -23,6 +23,8 @@ My neo citys website!!
 -Reltively popular
 -ITS SKBIDI SIGMA FROM OHIO LEVEL OF SKBIDI RIZZ EVEN MIKU LIKES IT SIX SEVEN
 ## Learning
+I'm learning C!
+
 Java Sricpt
 
 HTML
